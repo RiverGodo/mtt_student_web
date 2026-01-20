@@ -1,0 +1,102 @@
+.home-content{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.home-title{
+    height: 4rem;
+    padding: 0.8rem 2rem;
+    background-color: #fff;
+}
+.title-c{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.title-c-wel{
+    font-size: 0.96rem;
+    font-weight: 400;
+    margin-right: 0.3rem;
+    color: #364073;
+}
+.title-c-student{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 0.58rem;
+    width: 1.44rem;
+    background-color: #FFA003;
+    font-size: 0.4rem;
+    color: #fff;
+    border-radius: 0.08rem;
+}
+.title-e{
+    font-size: 0.36rem;
+    color: #364073;
+    opacity: 0.5;
+}
+.main-train{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f0f1f6;
+    padding: 0 1.6rem;
+    width: 100%;
+    min-height: 10.4rem;
+}
+.main-box{
+    height: 10rem;
+    width: 5.8rem;
+    margin-right: 0.534rem;
+    padding: 0.24rem;
+    background-color: #fff;
+    border-radius: 0.16rem;
+}
+.main-per{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 9.52rem;
+    width: 5.32rem;
+    background-color: #fff;
+    border: 0.02rem dashed #000;
+}
+.main-per-title{
+    font-size: 0.72rem;
+    margin-top: 1rem;
+    color: #474C63;
+}
+.main-per-detail{
+    font-size: 0.32rem;
+    margin-top: 0.4rem;
+    color: #474C63;
+    text-align: center;
+}
+.main-per-img{
+    height: 2.716rem;
+    width: 4.02rem;
+    margin-top: 0.8rem;
+}
+.main-per-btn{
+    width: 3.44rem;
+    height: 0.9rem;
+    margin-top: 1.104rem;
+    font-size: 0.36rem;
+    color: #4098FF;
+    letter-spacing: 0.02rem;
+    background-color: #fff;
+    border-color: #4098FF;
+}
+.main-box-right{
+    margin-right: 0;
+}
+.main-per-btn:hover{
+    background-color: #4098FF;
+    color: #fff;
+    box-shadow: 0 0 0.16rem #409eff
+}
+.main-box-right{
+    margin-right: 0;
+}

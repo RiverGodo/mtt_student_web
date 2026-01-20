@@ -1,0 +1,14 @@
+.head-portrait-card{
+  position: absolute;
+  background-color: #fff;
+  width: 6rem;
+  height: 3.2rem;
+  border:0.02rem solid #d7dde4;
+  padding: 0.4rem;
+  z-index: 1000;
+  left: 0.6rem;
+  top: -2.4rem;
+}
+.head-portrait-card>.ivu-card-body{
+  padding: 0rem;
+}

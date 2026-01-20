@@ -1,0 +1,101 @@
+.main {
+  background-color: #fff;
+  height: 100%;
+}
+.case {
+  width: 100%;
+  display: flex;
+  .case-col {
+    height: inherit;
+    padding: 0.2rem;
+    position: relative;
+    .case-main {
+      .main;
+    }
+  }
+  .case-col2 {
+    height: inherit;
+    padding: 0.2rem 0.2rem 0.2rem 0;
+    position: relative;
+    .case-main-select {
+      .main;
+      padding-bottom: 0.3rem;
+      .case-sel-title {
+        display: flex;
+        width: calc(100% + 0.2rem);
+        height: 1.2rem;
+        padding-left: 0.4rem;
+        line-height: 1.2rem;
+        font-family: PingFangSC-Regular;
+        font-size: 0.4rem;
+        font-weight: normal;
+        color: #474c63;
+        background-color: #ffffff;
+        border-bottom: 0.02rem solid #f0f0f7;
+        letter-spacing: 0.0234rem;
+        position: relative;
+        .list-num {
+          //flex: 1;
+          //width: 4.4rem;
+          font-size: 0.32rem;
+          letter-spacing: 0.0186rem;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+        .case-sel-time {
+          // position: absolute;
+          // right: 0.4rem;
+          padding-right: 0.4rem;
+          width: 4.2rem;
+          text-align: right;
+          font-family: PingFangSC-Regular;
+          font-size: 0.32rem;
+          color: #474c63;
+          .case-sel-time-color {
+            background: #333333;
+            border-radius: 0.06rem;
+            width: 0.44rem;
+            height: 0.44rem;
+            font-size: 0.32rem;
+            color: #ffffff;
+            display: inline-block;
+            line-height: 0.44rem;
+            text-align: center;
+          }
+          .case-sel-time-symbol{
+            height: 0.44rem;
+          }
+        }
+      }
+      .case-sel-content {
+        width: 100%;
+        overflow: hidden;
+        overflow-y: auto;
+        position: absolute;
+        background-color: #fff;
+      }
+      .case-main-btn {
+        display: flex;
+        justify-content: center;
+        position: absolute;
+        bottom: 1rem;
+        width: 100%;
+        .btn {
+          background: #4098ff;
+          box-shadow: 0 0 0.14rem 0 rgba(64, 152, 255, 0.5);
+          border-radius: 0.1rem;
+          width: 5.98rem;
+          height: 0.92rem;
+          border-radius: 0.08rem;
+          font-family: PingFangSC-Regular;
+          font-size: 0.4rem;
+          color: #ffffff;
+          letter-spacing: 0;
+          text-align: center;
+          line-height: 0.52rem;
+        }
+      }
+    }
+  }
+}

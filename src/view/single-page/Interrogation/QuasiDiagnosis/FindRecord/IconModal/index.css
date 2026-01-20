@@ -1,0 +1,34 @@
+.icon-modal-img{
+    max-width: 11.18rem;
+    width: 80%;
+    height: 80%;
+    margin:0.22rem auto;
+}
+.icon-modal-title{
+    font-family: PingFangSC-Regular;
+    font-size: 0.4rem;
+    color: #474C63;
+    letter-spacing: 0;
+    text-align: center;
+    height: 0.68rem;
+    line-height: 0.68rem;
+}
+.icon-modal-main-text{
+    height: 0.6rem;
+    line-height: 0.6rem;
+    margin-bottom: 0.2rem;
+    font-family: PingFangSC-Regular;
+    font-size: 0.32rem;
+    color: #474C63;
+}
+.icon-modal-main{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 0.4rem;
+}
+.icon-modal-content{
+    min-height: 10.96rem;
+}
+

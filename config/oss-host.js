@@ -1,0 +1,1 @@
+export default 'http://jhyl-static-file.oss-cn-hangzhou.aliyuncs.com'

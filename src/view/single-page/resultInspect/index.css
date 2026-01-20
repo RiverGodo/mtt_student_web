@@ -1,0 +1,106 @@
+.quasi-diagnosis{
+    height: 100%;
+}
+.timeline-main-content{
+    margin: 0.2rem;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    overflow-y: auto;
+    background-color: #fff;
+}
+.timeline-main{
+    padding-top: 0.8rem;
+    padding-left: 1.2rem;
+    width: inherit;
+}
+.timeline-name{
+    font-family: PingFangSC-Regular;
+    font-size: 0.48rem;
+    color: #474C63;
+    margin-top: 0.8rem;
+    margin-bottom: 0.6rem;
+}
+.timeline-time{
+    width: 1.52rem;
+    height: 0.56rem;
+    margin-left: -1.12rem;
+    background-color: #fff;
+    font-size: 0.4rem;
+    color: #474C63;
+    letter-spacing: 0;
+    font-family: PingFangSC-Medium;
+    letter-spacing: 0;
+}
+.timeline-time{
+    font-family: PingFangSC-Medium;
+    font-size: 0.4rem;
+    color: #474C63;
+    margin-top: 0.2rem;
+}
+.ivu-timeline{
+    margin-left: 0.74rem;
+}
+.ivu-timeline-item-content{
+    display: flex;
+}
+.timeline-content{
+    height: 1rem;
+    margin-left: 0.7rem;
+    background: #F0F0F7;
+    border-radius: 0.08rem;
+    display: flex;
+    max-width: 16rem;
+    line-height: 1rem;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+.timeline-content-color{
+    background: #FFA003;
+    border-radius: 0.08rem 0 0 0.08rem;
+    width: 0.2rem;
+}
+.timeline-content-course{
+    font-size: 0.36rem;
+    color: #474C63;
+    font-family: PingFangSC-Medium;
+    margin-left: 0.6rem;
+    flex: 1;
+}
+.timeline-content-essay{
+    font-size: 0.36rem;
+    color: #474C63;
+    font-family: PingFangSC-Regular;
+    line-height: 0.6rem;
+    margin: 0.2rem 0.4rem 0.2rem 0.5rem;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 13.06rem;
+}
+.timeline-content-img{
+    height: 0.84rem;
+    width: 0.84rem;
+    margin-left: 0.4rem;
+}
+.timeline-open{
+    font-family: PingFangSC-Regular;
+    font-size: 0.32rem;
+    color: #4098FF;
+    margin-left: 0.4rem;
+    cursor: pointer;
+    margin-top: 0.2rem;
+    height: 100%;
+    width: 0.8rem;
+}
+.ivu-timeline-item-head-blue{
+    display: none;
+}
+.timeline-content-right{
+    display: flex;
+    align-items: center;
+}
+.time-line-content-main{
+    margin-left: 0.7rem;
+}
+

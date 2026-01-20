@@ -1,0 +1,63 @@
+.basis-moal-Checkbox{
+    width: 0.44rem;
+    height: 0.44rem;
+}
+.basis-moal-Checkbox>.ivu-checkbox>.ivu-checkbox-inner{
+    width: 0.44rem;
+    height: 0.44rem;
+    background-color: #fff;
+    border: 0.02rem solid #9397AD !important;
+    border-radius: 0.08rem;
+}
+.inspect-content-Checkbox>.ivu-checkbox-checked .ivu-checkbox-inner{
+    border-color: #4098FF !important;
+}
+.inspect-title{
+    height: 1rem;
+    line-height: 1rem;
+    background: #F0F0F7;
+    font-size: 0.36rem;
+    color: #474C63;
+    padding-left: 0.8rem;
+}
+.inspect-content{
+    width: 100%;
+    height: 7.36rem;
+    overflow: hidden;
+    overflow-y: auto;
+}
+.inspect-modal-checkbox-item{
+    display: flex;
+    align-items: center;
+    margin: 0.2rem 0.2rem;
+    padding: 0.2rem 0.6rem;
+    position: relative;
+    font-size: 0.32rem;
+    color: #474C63;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.inspect-modal-checkbox-item:hover{
+    color: #4098FF;
+}
+.inspect-content-Checkbox>.ivu-checkbox-disabled>.ivu-checkbox-inner,.inspect-content-all-checkbox>.ivu-checkbox-disabled>.ivu-checkbox-inner{
+    background-color: #f3f3f3;
+    opacity: 0.21;
+}
+.ivu-checkbox-disabled.ivu-checkbox-checked .ivu-checkbox-inner:after{
+    border-color: #f3f3f3;
+}
+.check-inspect-icon{
+    position: absolute;
+    left: 0.6rem;
+    top: 0.2rem;
+    font-weight: 900;
+    z-index: 2222;
+}
+.basis-moal-Checkbox-icon-right{
+    right: 0.6rem;
+}
+.basis-moal-Checkbox-hint{
+    position: absolute;
+    left: 6.5rem;
+}

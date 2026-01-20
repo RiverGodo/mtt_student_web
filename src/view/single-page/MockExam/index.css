@@ -1,0 +1,59 @@
+.exam-content{
+    height: calc(100% - 1.2rem);
+    position: absolute;
+    top: 1.2rem;
+    min-height: 13.62rem;
+}
+.exam-topic{
+    margin: 0.2rem;
+    background: #FFFFFF;
+    border-radius: 0.08rem;
+    height: calc(100% - 0.4rem);
+    overflow: auto;
+}
+.exam-topic-title{
+    border-bottom: 0.02rem solid #F0F0F7;
+    font-family: PingFangSC-Regular;
+    font-size: 0.36rem;
+    color: #474C63;
+    padding: 0.34rem 0.34rem 0.3rem 0.4rem;
+}
+.exam-topic-content{
+    margin: 0.36rem 0.4rem;
+}
+.topic-content-box-title{
+    font-family: PingFangSC-Regular;
+    font-size: 0.36rem;
+    color: #474C63;
+}
+.radio-box{
+    margin: 0.4rem;
+}
+.chence{
+    display: inline-block;
+    width: auto;
+    min-width: 0.4rem;
+    padding: 0rem 0.1rem;
+    text-align: center;
+}
+.topic-content-checkbox-group{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    margin: 0.4rem;
+}
+.topic-content-checkbox-item{
+    font-size: 0.32rem;
+    color: #474C63;
+    margin-right: 0.6rem;
+}
+.radio-box-input{
+    display: none;
+}
+.radio-box-label{
+    font-family: PingFangSC-Regular;
+    font-size: 0.32rem;
+    color: #474C63;
+    margin-left: 0.26rem;
+}
+

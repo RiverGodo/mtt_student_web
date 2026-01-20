@@ -1,0 +1,97 @@
+.typeInquiry-main {
+  height: 100%;
+}
+.typeInquiry-h3 {
+  width: 100%;
+  height: 1.54rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.44rem;
+  text-align: center;
+  color: #474C63;
+  font-size: 0.36rem;
+}
+.type-inquiry-collapse {
+  height: calc(100% - 1.54rem);
+  font-size: 0.32rem;
+  font-weight: 600;
+}
+.type-inquiry-Panel > .ivu-collapse-header > .ivu-icon-ios-arrow-forward {
+  position: absolute;
+  right: 0.2rem;
+  top: 0.2rem;
+}
+.type-inquiry-Panel /deep/ .ivu-icon-ios-arrow-forward {
+  position: absolute;
+  right: 0.2rem;
+  top: 0.2rem;
+}
+.type-inquiry-collapse,
+.type-inquiry-collapse > .ivu-collapse-item {
+  border: none !important;
+}
+.type-inquiry-text {
+  display: inline-block;
+  height: 0.68rem;
+  line-height: 0.68rem;
+  margin-left: 0.6rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.type-inquiry-text-click {
+  color: #9397AD;
+}
+.type-inquiry-p {
+  width: 100%;
+  height: 0.68rem;
+  line-height: 0.68rem;
+  overflow: hidden;
+  font-size: 0.28rem;
+  font-weight: normal;
+  color: #474C63;
+  position: relative;
+}
+.is-three-type-inquiry {
+  width: calc(100% - 0.8rem);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.is-three-select {
+  width: calc(100% - 0.8rem);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  cursor: not-allowed;
+}
+.type-inquiry-p > .ivu-tooltip > .ivu-tooltip-rel {
+  height: 0.68rem;
+  width: 100% !important;
+}
+.type-inquiry-content {
+  display: flex;
+  cursor: pointer;
+}
+.type-inquiry-p-true {
+  color: #4098FF;
+  font-weight: 900;
+}
+.type-inquiry-icon {
+  position: absolute;
+  right: 0.4rem;
+  top: 0.1rem;
+  font-weight: 900;
+}
+.type-inquiry-tooltip {
+  height: 0.68rem;
+}
+.type-inquiry-tooltip:hover {
+  background-color: rgba(99, 99, 99, 0.3);
+}
+.type-color {
+  font-family: PingFangSC-Regular;
+  font-size: 0.32rem;
+  color: #474C63;
+  letter-spacing: 0;
+}

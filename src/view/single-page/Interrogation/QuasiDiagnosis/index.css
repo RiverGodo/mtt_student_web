@@ -1,0 +1,158 @@
+#quasi-diagnosis-tabs{
+  height: inherit !important;
+}
+#quasi-diagnosis-tabs > .ivu-tabs-bar {
+    display: flex !important;
+    justify-content: center !important;
+    height: 1rem;
+    margin: 0;
+  }
+  #quasi-diagnosis-tabs>.ivu-tabs-content{
+    height: inherit !important;
+  }
+  #quasi-diagnosis-tabs > .ivu-tabs-bar > .ivu-tabs-nav-container > .ivu-tabs-nav-wrap {
+    line-height: 0.7rem;
+    font-size: 0.36rem;
+    font-weight: 600;
+  }
+  .quasi-name1{
+      position: relative;
+      height: 100%;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+  }
+  .quasi-img{
+    margin: 1rem calc(50% - 1.54rem);
+    width: 2.68rem;
+    height:2.6rem;
+  }
+  .quasi-diagnosis-content{
+    width: 100%;
+    position: relative;
+  }
+  .add-quasi-btn{
+      position: absolute;
+      width: 3.6rem;
+      height: 0.9rem;
+      line-height: 0.86rem;
+      font-size: 0.32rem;
+      font-weight: 600;
+      background-color: #fff;
+      border-radius: 0.08rem;
+      color: #5298f7;
+      outline: none;
+      border: 0.02rem solid  #5298f7;
+      cursor: pointer;
+  }
+  .add-quasi-btn:active{
+    background-color: #fff;
+    outline: none
+  }
+  .diagnosis-main{
+    width: 100%;
+    height: calc(100% - 3.4rem);
+    overflow: hidden;
+    overflow-y: auto;
+}
+.add-quasi{
+  /* position: absolute;
+  top: 7.4rem; */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.diagnosis-main-add{
+  height: 0.8rem;
+  margin: 0.4rem 0.2rem 0rem 0.2rem;
+  background: #F0F0F7;
+  justify-content: center;
+}
+.diagnosis-main-text{
+  height: 0.6rem;
+  margin: 0.6rem 0.2rem 0rem 0.2rem;
+  border-top-left-radius: 0.08rem;
+  border-top-right-radius: 0.08rem;
+    width: calc(100% - 0.4rem);
+}
+.diagnosis-main-text,.diagnosis-main-add{
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.diagnosis-main-text-img{
+  position: absolute;
+  right: 0.2rem;
+    cursor: pointer;
+}
+.diagnosis-main-add-img,.diagnosis-main-text-img{
+  width: 0.36rem;
+  height: 0.4rem;
+}
+.diagnosis-main-text-span{
+  color: #FFFFFF;
+}
+.diagnosis-main-text-span,.diagnosis-main-add-basis{
+  margin-left: 0.2rem;
+  font-family: PingFangSC-Medium;
+  font-size: 0.32rem;
+  letter-spacing: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  width: 100%;
+}
+.diagnosis-main-add-btn{
+  display: flex;
+  align-items: center;
+  width: 1.88rem;
+  /*position: absolute;*/
+  /*right: 0.2rem;*/
+  cursor: pointer;
+}
+.diagnosis-main-add-basis{
+   color: #4098FF
+}
+.add-basis-list{
+  padding: 0.2rem;
+}
+.add-basis-item {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding: 0.2rem;
+}
+.add-basis-item-img{
+  width: 0.4rem;
+  height: 0.4rem;
+  margin-right: 0.2rem;
+}
+.add-basis-item-text{
+  height: 0.44rem;
+  line-height: 0.44rem;
+  white-space: nowrap;
+  overflow: hidden;
+  /*text-overflow: ellipsis;*/
+  font-size: 0.32rem;
+  color: #474C63;
+  letter-spacing: 0;
+    display: flex;
+    align-items: center;
+}
+.diagnosis-main-text1{
+  background: #A876F9;
+}
+.diagnosis-main-text2{
+  background: #FFA003;
+}
+.diagnosis-main-text3{
+  background: #0AC7E6;
+}
+.quasi-item-tooltip{
+  display: inline-block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}

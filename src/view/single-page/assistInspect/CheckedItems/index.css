@@ -1,0 +1,107 @@
+.checked-items-no-Examination,.checked-items{
+    width: 100%;
+    height: 100%;
+}
+.checked-items-title{
+    color: #474C63;
+    height: 1.18rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+.checked-items-text{
+    padding-left: 0.4rem;
+    font-size: 0.36rem
+}
+.checked-items-btn{
+    position: absolute;
+    top: 0.26rem;
+    right: 0.44rem;
+}
+.checked-items-btn-delete{
+    width: 1.6rem;
+}
+.checked-items-btn-delete,.checked-items-btn-check{
+    height: 0.72rem;
+    line-height: normal;
+    border-radius: 0.08rem;
+    padding: 0.08rem 0.48rem;
+    font-size: 0.32rem
+}
+.checked-items-btn-check{
+    width: 2.2rem;
+    margin-left: 0.4rem;
+}
+.no-checked-items-content{
+    height: calc(100% - 1.2rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.checked-items-content{
+    font-size: 0.32rem;
+    color: #474C63;
+    height: calc(100% - 1.6rem);
+    overflow: hidden;
+    overflow-y: auto
+}
+.no-checked-items-content.checked-items-content{
+    width: 100%;
+    position: relative;
+}
+.no-checked-items{
+    height: 3.04rem;
+    font-size: 0.32rem;
+    color: #9397AD;
+}
+.checked-items-img{
+   width: 2.68rem;
+   height:2.6rem;
+}
+.no-checked-items-text{
+    height: 0.4rem;
+    line-height: 0.4rem;
+    text-align: center;
+}
+.checked-items-main{
+    width: inherit;
+    padding: 0rem 0.4rem 0rem 0.4rem;
+}
+.checked-items-total{
+    margin: 0.4rem 1.36rem 0.4rem 0rem;
+    display: flex;
+    justify-content: flex-end;
+}
+.checked-items-span{
+    position: absolute;
+    right: 3.2rem;
+    width: 1.2rem;
+}
+.checked-items-content-img{
+    position: relative;
+    top: 0.06rem;
+    height: 0.32rem;
+    width: 0.36rem;
+}
+.checked-items-content-item{
+    display: flex;
+    align-items: center;
+    margin: 0.4rem 0;
+    position: relative;
+    cursor: pointer;
+}
+.checked-items-content-price{
+    margin-right: 0.6rem;
+}
+.checked-items-content-text{
+    margin-right: 0.4rem;
+}
+.checked-items-content-item:hover{
+    color: #4098FF;
+}
+.examination-result{
+   width: 100%;
+   height: 100%;
+}
+

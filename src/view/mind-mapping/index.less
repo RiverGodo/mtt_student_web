@@ -1,0 +1,104 @@
+.btntrue{
+    background-color: #Fbebe2
+}
+.btnfalse{
+    background-color: #f0f1f6
+}
+.linne1{
+    height: 0.02rem;
+    width: 1rem;
+    border: none;
+    background-color: #ddd;
+}
+.mind-btn{ font-size: 0.28rem; }
+.main-question{
+    flex: 1;
+    border-left: 0.02rem solid #ddd;
+    padding-left: 0.2rem;
+    .main-question-item{
+      white-space: nowrap;
+      margin-bottom: 0.1rem;
+    }
+ }
+.mind-mapping{
+    margin: 0 auto;
+    margin-top: 1.6rem;
+    position: relative;
+    .mind-content{
+        position: relative;
+        height: 1.2rem;
+        display: flex;
+        justify-content: center;
+        .line1{
+            position: relative;
+            left: 50%;
+            height: 0.6rem;
+            width: 0.02rem;
+            border: none;
+            background-color: #ddd;
+        }
+        .mind-content-left{
+            position: relative;
+            top: -1.2rem;
+            left: 100%;
+            height: 0.6rem;
+            display: flex;
+            flex-wrap: nowrap;
+            align-items: center;
+            .line-left{
+              .linne1
+            }
+        }
+    }
+    .mind-content-2{
+        margin: 0 auto;
+        position: relative;
+        display: flex;
+        top: 0.1rem;
+        justify-content: center;
+        flex-direction: column;
+        .line-level-2{
+            height: 0.02rem;
+            border: none;
+            background-color: #ddd;
+            margin: 0 auto;
+        }
+        .mind-main-2{
+            margin: 0 auto;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            // width: 100%;
+            .mind-main-item-2{
+                // flex:1;
+                .mind-item{
+                    position: relative;
+                    .longitudinal-line-2{
+                        height: 0.6rem;
+                        width: 0.02rem;
+                        border: none;
+                        background-color: #ddd;
+                        position: relative;
+                        left: 50%;
+                    }
+                    .mind-item-btn{
+                      display: flex;
+                      justify-content: center;
+                    }
+                    .mind-main-direction-left{
+                        position: absolute;
+                        top: 0.3rem;
+                        // left: calc(50% + );
+                        display: flex;
+                        flex-wrap: nowrap;
+                        justify-content: center;
+                        align-items: center;
+                        .direction-left-level-line{
+                            .linne1
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

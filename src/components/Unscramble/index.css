@@ -1,0 +1,78 @@
+.unscramble-mod-btn{
+    width: 200px;
+    height: 36px;
+    font-family: PingFangSC-Regular;
+    font-size: 16px;
+    color: #FFFFFF;
+    letter-spacing: 0;
+    line-height: 21px;
+    margin: 18px 0px 44px 0px;
+    margin-right: 24px;
+}
+.unscramble-mod>.ivu-modal-wrap>.ivu-modal>.ivu-modal-content>.ivu-modal-footer{
+    border: none
+}
+#unscramble-mod-tabs{
+    height: inherit !important;
+}
+#unscramble-mod-tabs > .ivu-tabs-bar {
+    display: flex !important;
+    justify-content: center !important;
+    height: 28px;
+    margin: 0;
+    border: none
+}
+#unscramble-mod-tabs>.ivu-tabs-content{
+    height: inherit !important;
+}
+#unscramble-mod-tabs > .ivu-tabs-bar > .ivu-tabs-nav-container > .ivu-tabs-nav-wrap {
+    line-height: 12px;
+    font-size: 20px;
+    font-weight: normal;
+}
+#unscramble-mod-tabs > .ivu-tabs-bar > .ivu-tabs-nav-container > .ivu-tabs-nav-wrap >.ivu-tabs-nav-scroll>.ivu-tabs-nav>.ivu-tabs-ink-bar{
+    height: 0;
+}
+.unscramble-mod-content{
+   margin: 0px 40px;
+}
+.unscramble-mod-foot{
+    display: flex;
+    justify-content: center;
+}
+.unscramble-mod-title{
+    font-size: 18px;
+    font-weight: normal;
+}
+.unscramble-mod-title,.unscramble-mod-title2{
+    margin-top: 30px;
+    color: #474C63;
+}
+.unscramble-mod-title2{
+    font-family: PingFangSC-Medium;
+    font-size: 20px;
+}
+.unscramble-mod-textarea{
+    margin-top: 20px;
+}
+.unscramble-mod-textarea>textarea{
+    padding: 14px 20px !important;
+    font-size: 16px;
+    border-radius: 0px;
+    border: 1px solid #C8CCDD;
+}
+.unscramble-mod-main-content{
+    height: 380px;
+    overflow: hidden;
+    overflow-y: auto;
+}
+.unscramble-mod-main-content-p{
+    margin-top: 20px;
+    font-family: PingFangSC-Regular;
+    font-size: 16px;
+    color: #474C63;
+    letter-spacing: 0;
+    text-align: justify;
+    line-height: 30px;
+}
+

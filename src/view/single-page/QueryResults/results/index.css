@@ -1,0 +1,17 @@
+#results-tabs{
+  min-height: inherit !important;
+}
+#results-tabs > .ivu-tabs-bar {
+  display: flex !important;
+  justify-content: center !important;
+  height: 1.1rem;
+  margin: 0;
+}
+#results-tabs>.ivu-tabs-content{
+  height: inherit !important;
+}
+#results-tabs > .ivu-tabs-bar > .ivu-tabs-nav-container > .ivu-tabs-nav-wrap {
+  line-height: 0.8rem;
+  font-size: 0.32rem;
+  font-weight: 600;
+}

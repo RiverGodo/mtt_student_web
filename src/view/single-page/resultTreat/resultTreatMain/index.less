@@ -1,0 +1,201 @@
+.drug-content{
+    margin: 0.16rem 0.2rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.drug-header{
+    font-family: PingFangSC-Regular;
+    font-size: 0.36rem;
+    color: #474C63;
+    padding: 0.34rem 0.4rem;
+    background-color: #fff;
+    border-bottom: 0.02rem solid #F0F0F7;
+}
+.drug-main{
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+}
+.nurse-main{
+    flex: 1;
+    background-color: #fff;
+}
+.drug-main-left{
+    background-color: #e4e4eb;
+    // display: flex;
+    // flex-direction: column;
+    min-width: 4rem;
+    width: 25%;
+    overflow: hidden;
+    overflow-y: scroll;
+    .drug-main-left-radios{
+        display: flex;
+        flex-direction: column;
+        margin: 0.6rem 0.4rem;
+        //overflow: hidden;
+
+        /deep/ .ivu-radio-wrapper {
+            font-size: 0.32rem;
+            margin-left: 0rem;
+            margin-right: 0rem;
+        }
+        .drug-main-left-radios-text{
+            font-family: PingFangSC-Regular;
+            font-size: 0.32rem;
+            color: #474C63;
+            margin-bottom: 0.4rem;
+        }
+        /deep/ .radios-mark-icon{
+            left: 6px;
+        }
+    }
+    .ivu-radio-wrapper{
+        font-family: PingFangSC-Regular;
+        font-size: 0.32rem;
+        color: #474C63;
+        margin-bottom: 0.4rem;
+        width: 100%;
+    }
+    .ivu-radio{
+        margin-right: 0.4rem;
+    }
+
+}
+.drug-main-right{
+    flex: 1;
+    background-color: #fff;
+    padding: 0.6rem 1.56rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    .drug-main-right-modal{
+        font-family: PingFangSC-Regular;
+        font-size: 0.32rem;
+        color: #474C63;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    .drug-main-right-modal-content{
+        margin: 0 0.4rem 0.6rem 0.2rem;
+    }
+    .drug-main-right-modal-content,.nurse-main-right-modal-content{
+
+        .drug-main-right-modal-text{
+            margin-bottom: 0.2rem;
+            min-width: 1.6rem;
+            min-height: 0.48rem;
+            position: relative;
+            //width: 100%;
+        }
+        .drug-main-right-modal-input{
+            height: 0.68rem;
+            width: inherit;
+            background: #FFFFFF;
+            border: 0.02rem solid #C8CCDD;
+            border-radius: 0.08rem;
+            padding: 0.12rem 0.3rem;
+        }
+        .drug-main-right-modal-select{
+            height: 0.68rem;
+            width: inherit;
+        }
+        .ivu-select-selection{
+            height: 0.68rem;
+        }
+        .ivu-select-selected-value{
+            font-family: PingFangSC-Regular;
+            font-size: 0.32rem;
+            color: #474C63;
+        }
+        .ivu-select-item{
+            font-family: PingFangSC-Regular;
+            font-size: 0.32rem;
+            color: #474C63;
+        }
+        /deep/ .ivu-select-placeholder{
+            font-family: PingFangSC-Regular;
+            font-size: 0.32rem;
+            color: #9397AD;
+        }
+        .nurse-main-right-modal-input{
+            font-family: PingFangSC-Regular;
+            font-size: 0.32rem;
+            color: #474C63;
+            width: inherit;
+            height: 0.68rem;
+            background: #FFFFFF;
+            border: 0.02rem solid #C8CCDD;
+            border-radius: 0.08rem;
+            padding-left: 0.16rem;
+        }
+        .nurse-main-right-modal-input::-webkit-input-placeholder{
+            color: #9397AD;
+        }
+        .drug-main-right-modal-textarea{
+            height: 1.72rem;
+            width: 100%;
+            background: #FFFFFF;
+            border: 0.02rem solid #C8CCDD;
+            border-radius: 0.08rem;
+            padding: 0.12rem 0.3rem;
+        }
+        .nurse-main-right-modal-textarea{
+            height: 2.56rem;
+            width: 100%;
+            background: #FFFFFF;
+            border: 0.02rem solid #C8CCDD;
+            border-radius: 0.08rem;
+            padding: 0.12rem 0.3rem;
+            resize:none;
+        }
+    }
+    .drug-main-right-btn{
+        height: 0.72rem;
+        width: 4rem;
+        background: #4098FF;
+        border-radius: 0.08rem;
+        font-family: PingFangSC-Regular;
+        font-size: 0.32rem;
+        color: #FFFFFF;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 1rem;
+    }
+}
+/deep/ .ivu-radio-group{
+    height: 0.44rem;
+    line-height: 0.44rem;
+    margin-bottom: 0.4rem;
+//    width: 100%;
+//    overflow: hidden;
+//    text-overflow: ellipsis;
+}
+/deep/ .ivu-select-placeholder{
+    font-size: 0.32rem;
+}
+
+.other-item{
+    margin: 0 0.4rem 0.6rem 0.2rem;
+}
+.other-item-btn,.other-item-btn2{
+    background: #fff;
+}
+.other-item-btn2{
+    margin-left: 0.6rem;
+}
+/deep/ .ivu-select-selection .ivu-select-selected-value, /deep/ .ivu-tag-text{
+    font-size: 0.32rem;
+    color: #474C63;
+}
+.must-text{
+    color: #EB0C0C;
+    position: absolute;
+    left: -0.16rem;
+}

@@ -1,0 +1,40 @@
+/* .thinking{
+  height: inherit;
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: hidden;
+} */
+.thinking-tabs-col5 {
+    background-color: #fff;
+    /* height: auto; */
+    /* width: 21%; */
+  }
+  .thinking-tabs-col-2{
+    position: relative;
+  }
+  .transition-left{
+    z-index: 2;
+    position: absolute;
+    bottom: calc(50% - 40px);
+    left: 0;
+    display: block;
+    width: 16px;
+    height: 80px;
+    background-color: #9297ab;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+  .transition-left-icon{
+    font-size: 16px;
+    color: #fff;
+    margin-top: 32px;
+  }
+  .thinking-tabs-col-else{
+    background-color: #fff;
+  }
+.styleRightSlot{
+   background-color: #fff;
+}
+/* .styleRightSlot,.styleLeftSlot{
+  max-width: 300px;
+} */

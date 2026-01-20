@@ -1,0 +1,136 @@
+.case-main {
+  padding: 10px 0.5rem 0rem 0.5rem;
+  background: #f0f0f6;
+  height: 100% !important;
+}
+.case-main-span {
+  height: 0.4rem;
+  font-size: 0.28rem;
+  font-weight: 600;
+  color: #9397AD;
+  margin-bottom: 0.4rem;
+}
+.chat{
+  display: -webkit-flex; /* Safari */
+  display: flex;
+  /* min-height: 729px; */
+  height: 14.58rem;
+  flex-direction:row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: flex-start;
+  overflow: hidden;
+  background: #f0f0f6;
+}
+.chat-card{
+  margin-left: 0.1rem;
+  margin-right: 0.1rem;
+  width: calc(100% /3 - 0.2rem);
+  margin-bottom: 0.4rem;
+  height: 3.2rem;
+  width: 7.2rem;
+  box-sizing: border-box
+}
+.chat-card>.ivu-card-body{
+  padding: 0rem;
+}
+.chat-card-list{
+  height: 3.2rem;
+  padding:0.3rem ;
+}
+.chat-card-list-btn-list{
+  width: 2rem;
+  height: 1.8rem;
+  position: absolute;
+  right: 0.3rem;
+  bottom: 0.5rem;
+}
+.chat-card-list-btn{
+  line-height: normal;
+  margin-top: 0.3rem;
+  width: 2rem;
+  height: 0.6rem;
+  border-radius: 0.28rem;
+  padding: 0.08rem 0.36rem;
+  font-size: 0.32rem
+}
+.chat-card-case-flex{
+  margin-top: 0.46rem;
+  height: 0.56rem;
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.chat-card-case{
+  border-top-right-radius: 0.26rem;
+  border-bottom-right-radius: 0.26rem;
+  height: 0.52rem;
+  line-height: 0.52rem;
+  width: 1.4rem !important;
+  text-align: center;
+  background-color: #f3a43b;
+  color: #fff;
+  font-size: 0.32rem
+}
+.chat-card-title{
+  margin-right: 0.4rem;
+  width: 100%;
+  height: 0.56rem;
+  padding-left: 0.2rem;
+  font-size: 0.4rem;
+  font-weight: 600;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.chat-card-list-img{
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 0.08rem;
+}
+.chat-card-list-p{
+  position: absolute;
+  left: 2.3rem;
+  top: 1.44rem;
+}
+.chat-card-list-name{
+  font-size: 0.32rem;
+  display: flex;
+  align-items: center;
+}
+.chat-card-list-sex{
+  font-size: 0.28rem;
+  font-weight: 600;
+}
+.last-practice{
+  margin-top: 0.2rem;
+  font-size: 0.24rem;
+  color: #474C63;
+}
+.last-practice-scores{
+  color: #F54802;
+}
+.cart-card-start-btn,.cart-card-restart-btn:hover{
+  border: 0.02rem solid #4098FF;
+  color: #4098FF;
+  background-color: #fff;
+}
+.cart-card-start-btn:hover{
+   background-color: #4098FF;
+   color: #fff;
+}
+.chat-card-list-btn-1{
+  margin-top: 1.2rem;
+}
+.chat-card-case0{
+  background: #CDCED3;
+}
+.chat-card-case1{
+  background: #74C818;
+}
+.chat-card-case2{
+background: #FFA003;
+}
+.chat-card-case3{
+background: #FF5900;
+}

@@ -1,0 +1,20 @@
+#thinking-tabs > .ivu-tabs-bar {
+  display: flex !important;
+  justify-content: center !important;
+  height: 1.2rem;
+  margin: 0;
+  background-color: #fff;
+  border-bottom: none;
+  box-shadow: 0 0 0.3rem 0 rgba(117,124,157,0.10);
+}
+#thinking-tabs > .ivu-tabs-bar > .ivu-tabs-nav-container > .ivu-tabs-nav-wrap {
+  line-height: 0.9rem;
+  font-size: 0.32rem;
+  font-weight: 600;
+  font-size: 0.36rem;
+}
+.thinking-training{
+  width: 100%;
+  min-height: 14.82rem;
+}
+

@@ -1,0 +1,79 @@
+.patient-modal>.ivu-modal-wrap>.ivu-modal>.ivu-modal-content>.ivu-modal-body{
+  padding: 0.4rem;
+  color: #474C63;
+}
+.patient-modal-title{
+    height: 0.56rem;
+    line-height: 0.56rem;
+    font-size: 0.4rem;
+    text-align: center;
+    margin-bottom: 0.4rem;
+}
+.patient-divider.ivu-divider-horizontal{
+  margin: 0rem;
+  background:#F0F0F7;
+}
+.patient-left-divider.ivu-divider-horizontal{
+  margin: 0rem;
+  background:#CDCED3;
+}
+.patient-modal-main{
+  display: flex;
+  flex-wrap: nowrap;
+  padding-top: 0.4rem;
+}
+.patient-modal-Left{
+  width: 3.6rem;
+  height: 6.56rem;
+  padding: 0.4rem 0.3rem;
+  background: #F0F0F7;
+  border-radius: 0.08rem;
+}
+.patient-modal-content{
+  padding-left: 0.6rem;
+  flex: 1
+}
+.patient-modal-left-img{
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-left: 0.3rem;
+}
+.patient-modal-left-name{
+  height: 0.5rem;
+  line-height: 0.5rem;
+  text-align: center;
+  color: #474C63;
+  margin: 0.3rem;
+  font-size: 0.36rem;
+}
+.patient-left-info{
+  margin: 0.3rem 0.3rem 0.1rem 0.3rem;
+}
+.patient-left-item{
+  height: 0.44rem;
+  line-height: 0.44rem;
+}
+.patient-left-item,.patient-content-item{
+  margin-bottom: 0.3rem;
+  font-size: 0.32rem;
+  color: #474C63;
+}
+.patient-content-item{
+  height: auto;
+}
+.patient-content-item{
+  display: flex;
+}
+.patient-content-tilte{
+  width: 1.6rem;
+  height: 0.44rem;
+  font-size: 0.32rem;
+}
+.patient-content-details{
+   padding-left: 0.2rem;
+   flex:1;
+   font-size: 0.32rem;
+   letter-spacing: 0;
+   text-align: justify;
+   line-height: 0.5rem;
+}

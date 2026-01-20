@@ -1,0 +1,70 @@
+.info-card>.ivu-tooltip-popper>.ivu-tooltip-content>.ivu-tooltip-inner{
+  max-width: none;
+  padding: 0;
+}
+.info-card{
+  position: absolute;
+  top: 0.4rem;
+}
+.info-card>.ivu-tooltip-popper{
+ left: 0rem !important;
+ z-index: 1;
+}
+/*.info-card-box > .ivu-tooltip-popper[x-placement^="top"] .ivu-tooltip-arrow{*/
+/*  bottom: 0;*/
+/*  border-width: 0.2rem 0.2rem 0 !important;*/
+/*  border-top-color:#fff !important;*/
+/*}*/
+.interrogation-card{
+  background-color: #fff;
+  width: 6rem;
+  height: 3.64rem;
+  border:0.02rem solid #d7dde4;
+  box-shadow: 0rem 0.2rem 0.2rem rgba(117,124,157,0.10);
+  padding: 0.4rem;
+  }
+  .interrogation-card-list-img{
+    border-radius: 0.08rem;
+  }
+  .interrogation-card-list-p{
+    position: absolute;
+    left: 2.4rem;
+    top: 0.48rem;
+    color: #474C63;
+  }
+  .interrogation-card-list-name{
+    font-size: 0.36rem;
+    color: #474C63;
+  }
+  .interrogation-card-list-sex{
+    margin-top: 0.2rem;
+    font-size: 0.28rem;
+    font-weight: 600;
+  }
+  .interrogation-card-case-flex{
+    margin-top: 0.22rem;
+    margin-bottom: 0.2rem;
+    display: flex;
+    flex-wrap: nowrap;
+    color: #fff
+  }
+  .interrogation-card-case{
+    height: 0.4rem;
+    line-height: 0.4rem;
+    width: 0.8rem;
+    text-align: center;
+  }
+  .interrogation-card-title{
+    height: 0.4rem;
+    line-height: 0.4rem;
+    width: calc(100% - 0.76rem);
+    margin-left: 0.36rem;
+    font-size: 0.32rem;
+    font-weight: 600;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: #474C63;
+  }
+
+

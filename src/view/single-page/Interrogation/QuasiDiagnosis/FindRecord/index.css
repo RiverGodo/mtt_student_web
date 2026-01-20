@@ -1,0 +1,129 @@
+.find-record-content{
+    padding: 0.6rem 0.6rem 0 0.4rem;
+    overflow: hidden;
+    overflow-y: auto;
+}
+.box{
+    margin-bottom: 0.6rem;
+}
+.title{
+    margin-bottom: 0.2rem;
+}
+.title-time{
+    font-size: 0.32rem;
+    color: #474C63;
+    font-family: PingFangSC-Medium;
+    margin-right: 0.2rem;
+    cursor: pointer;
+}
+.title-operation{
+    font-size: 0.32rem;
+    color: #474C63;
+    font-family: PingFangSC-Medium;
+    cursor: pointer;
+}
+.detail-inter{
+    font-family: PingFangSC-Regular;
+    font-size: 0.32rem;
+    color: #686F92;
+    margin-bottom: 0.2rem;
+}
+.detail2{
+    display: flex;
+    align-items: center;
+    font-family: PingFangSC-Regular;
+    font-size: 0.32rem;
+    color: #686F92;
+    margin-bottom: 0.2rem;
+}
+.detail{
+    font-family: PingFangSC-Regular;
+    font-size: 0.32rem;
+    color: #686F92;
+    margin-bottom: 0.2rem;
+}
+.detail-img,.detail-img-quasi{
+    display: block;
+    height: 0.32rem;
+    width: 0.32rem;
+    border-radius: 50%;
+    margin-right: 0.2rem;
+}
+.detail-img-quasi{
+    margin-top: 0.06rem;
+}
+.detail-char,.detail-char-basis{
+    flex: 1;
+    height: 0.44rem;
+    line-height: 0.4rem;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis
+}
+.basis-blacks{
+    display: inline-block;
+    height: 0.44rem;
+}
+.detail-char-basis2{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    height: 0.44rem;
+    line-height: 0.4rem;
+}
+.detail-char2{
+    height: 0.44rem;
+    line-height: 0.4rem;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis
+}
+.detail-char3{
+    height: 0.44rem;
+    line-height: 0.4rem;
+}
+.detail-char-basis{
+    display: inline-block;
+}
+.blacks{
+    display: inline-block;
+}
+.type_child{
+    font-size: 0.32rem;
+    color: #686F92;
+    margin-bottom: 0.2rem;
+}
+.detail-char-auxiliary{
+    display: flex;
+    align-items: center;
+}
+.detail-char-active{
+    font-size: 0.32rem;
+    color: #4098FF;
+    text-decoration: underline;
+    cursor: pointer;
+}
+.detail-audio-img,.detail-char-imgs,.detail-video-img{
+    margin-left: 0.2rem;
+    /* position: relative;
+    top: 0.04rem */
+}
+.detail-audio-img{
+    width: 0.214rem;
+    height: 0.22rem;
+}
+.detail-char-imgs,.detail-video-img{
+    height: 0.28rem;
+    width: 0.342rem;
+}
+.basis-img{
+    position: relative;
+    top: -0.04rem
+}
+.basis-more{
+    width: 100%;
+    font-family: PingFangSC-Regular;
+    font-size: 0.32rem;
+    color: #686F92;
+    margin-bottom: 0.2rem;
+}

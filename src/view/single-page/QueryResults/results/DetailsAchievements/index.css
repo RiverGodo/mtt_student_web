@@ -1,0 +1,21 @@
+.details-achievements{
+    padding: 0.4rem;
+    width: 100%;
+    height: 100%;
+}
+.details-title{
+    margin:0.8rem 0.4rem 0.46rem 0.4rem;
+    text-align: center;
+    font-size: 0.36rem;
+    color: #474C63;
+}
+.details-title-btn{
+    margin-left: 7.5%;
+    width: 85%;
+    height: 0.72rem;
+}
+.details-datatime{
+    width: 100%;
+    height: 0.84rem;
+    margin-bottom: 1.4rem;
+}
